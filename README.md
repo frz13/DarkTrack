@@ -110,4 +110,3 @@ DarkTrack uses **Manifest V3**, JavaScript, CSS, and the Chromium Extensions API
 
 **Created by: [frz](https://github.com/frz13)**
 
-**Repository: [github.com/frz13/DarkTrack](https://github.com/frz13/DarkTrack)**
