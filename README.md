@@ -5,7 +5,7 @@
 **DarkTrack** — расширение для Chromium-браузеров, которое добавляет тёмную тему для **Rutor** и **RuTracker**. Расширение адаптирует цвета страниц под тёмное оформление и добавляет переключатель темы непосредственно в меню сайта.
 
 <p align="center">
-  <img src="https://i.ibb.co/5xjHvFXn/Dark-Track.png" width="160" alt="DarkTrack logo">
+  <img src="" width="160" alt="DarkTrack logo">
 </p>
 
 ## Возможности
