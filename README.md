@@ -18,12 +18,8 @@
 
 ## Поддерживаемые сайты
 
-- [Rutor.info](https://rutor.info/)
-- [Rutor.is](https://rutor.is/)
-- [RuTracker.org](https://rutracker.org/)
-- [RuTracker.net](https://rutracker.net/)
-- [RuTracker.nl](https://rutracker.nl/)
-
+- [Rutor]
+- [Rutracker]
 ## Переключение темы
 
 Переключатель добавляется непосредственно в навигацию сайта — отдельная плавающая кнопка или дополнительное окно не используются.
@@ -63,9 +59,7 @@ DarkTrack использует **Manifest V3**, JavaScript, CSS и API расш�
 
 **DarkTrack** is a Chromium browser extension that adds a dark theme to **Rutor** and **RuTracker**. It adapts website colors to a dark appearance and places a theme switch directly in the website navigation.
 
-<p align="center">
-  <img src="https://i.ibb.co/5xjHvFXn/Dark-Track.png" width="160" alt="DarkTrack logo">
-</p>
+
 
 ## Features
 
@@ -79,12 +73,8 @@ DarkTrack использует **Manifest V3**, JavaScript, CSS и API расш�
 
 ## Supported websites
 
-- [Rutor.info](https://rutor.info/)
-- [Rutor.is](https://rutor.is/)
-- [RuTracker.org](https://rutracker.org/)
-- [RuTracker.net](https://rutracker.net/)
-- [RuTracker.nl](https://rutracker.nl/)
-
+- [Rutor]
+- [Rutracker]
 ## Theme switching
 
 The switch is integrated into the website navigation. DarkTrack does not use a floating button or a separate popup window.
