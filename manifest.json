@@ -1,0 +1,36 @@
+{
+  "manifest_version": 3,
+  "name": "DarkTrack",
+  "version": "2.1.0",
+  "author": "frz",
+  "description": "Dark Theme for Rutor and Rutracker 0
+created by: frz
+https://github.com/frz13/",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "*://*/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://rutor.info/*",
+        "*://*.rutor.info/*",
+        "*://rutor.is/*",
+        "*://*.rutor.is/*",
+        "*://rutracker.org/*",
+        "*://*.rutracker.org/*",
+        "*://rutracker.net/*",
+        "*://rutracker.nl/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_start"
+    }
+  ]
+}
